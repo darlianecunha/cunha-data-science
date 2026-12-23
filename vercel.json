@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://ribeirocunha.com/#portfolio",
+      "permanent": true
+    }
+  ]
+}
